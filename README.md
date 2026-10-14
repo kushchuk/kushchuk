@@ -42,16 +42,13 @@ All demos use fictional companies and synthetic data.
 |---|---|---|
 | [abm-targeting-and-prospecting](https://github.com/kushchuk/abm-targeting-and-prospecting) | How do you build an ABM list for a niche market, and turn campaign exposure into something Sales can act on? | |
 | [trade-show-leads-to-crm](https://github.com/kushchuk/trade-show-leads-to-crm) | How does every badge scan reach the right salesperson in the CRM without anyone guessing? | |
-| [b2b-campaign-landers-playbook](https://github.com/kushchuk/b2b-campaign-landers-playbook) | How do you plan and ship webinar and lead-magnet landers, and what do you do when paid ads don't fill the room? | |
-| [webinar-comms-playbook](https://github.com/kushchuk/webinar-comms-playbook) | How do you fill a B2B webinar with a €0 personal invite when paid ads don't work? | |
+| [b2b-campaign-landers-playbook](https://github.com/kushchuk/b2b-campaign-landers-playbook) | How do you plan and ship webinar and lead-magnet landers, and fill the room with a €0 personal invite when paid ads don't work? | |
 
 ### SEO, AEO and content
 
 | Project | What it answers | Demo |
 |---|---|---|
 | [agentic-seo-operating-system](https://github.com/kushchuk/agentic-seo-operating-system) | How do you run SEO as a versioned repository that people and AI agents both read and write? | |
-| [technical-seo-aeo-audit-playbook](https://github.com/kushchuk/technical-seo-aeo-audit-playbook) | How do you audit a B2B blog for search engines and AI answer engines, and what changed after the fixes? | |
-| [content-repurposing-framework](https://github.com/kushchuk/content-repurposing-framework) | How does one webinar or talk become a month of channel-native posts, AI-drafted and human-approved? | |
 | [scientific-editorial-conventions](https://github.com/kushchuk/scientific-editorial-conventions) | How do you get scientific content into print without changing the science? | |
 
 ### Brand, operations and AI enablement
@@ -62,7 +59,7 @@ All demos use fictional companies and synthetic data.
 | [marketing-ops-automation](https://github.com/kushchuk/marketing-ops-automation) | How does one marketer run production, the website platform and brand consistency without changing how anyone else works? | |
 | [claude-onboarding-kit](https://github.com/kushchuk/claude-onboarding-kit) | How do colleagues who have never used an AI assistant learn to use one well and safely? | [Guide](https://kushchuk.github.io/claude-onboarding-kit/guide/) |
 | [claude-skills-for-marketers](https://github.com/kushchuk/claude-skills-for-marketers) | How do you package marketing methods as Claude skills that run the same way every time? | |
-| [marketer-ships-with-claude-code](https://github.com/kushchuk/marketer-ships-with-claude-code) | How does a marketer who doesn't write code ship safe production changes with Claude Code? | |
+| [marketer-ships-with-claude-code](https://github.com/kushchuk/marketer-ships-with-claude-code) | How does a marketer who doesn't write code ship safe production changes with Claude Code, including a full technical SEO and AEO audit? | |
 
 ## Tools and platforms
 
