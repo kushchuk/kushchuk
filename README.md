@@ -5,7 +5,7 @@
 **Full-stack B2B marketer · measurement · marketing operations · SEO and AEO · AI enablement**
 Helsinki, Finland · [Portfolio](https://valeriya-kushchuk.lovable.app) · [LinkedIn](https://www.linkedin.com/in/vkushchuk)
 
-I'm a B2B marketer who builds the systems marketing runs on: measurement, lead handling, search, content production and AI adoption. My work spans life science, where sales cycles run for years and every claim passes expert review, and an AI-native software startup, where I set up SEO from zero and shipped website changes as developer-reviewed pull requests. I build with Claude and Claude Code without being a developer: the code in these repos was written by Claude under my direction, and each repo says who did what. I put the rules in files, so people and AI agents follow the same ones.
+I'm a B2B marketer who builds the systems marketing runs on: measurement, lead handling, search, content production and AI adoption. I do it now at Hytest, a Finnish life science company, where sales cycles run for years and every claim passes expert review. Before that I ran marketing at a business-banking fintech and a crypto brokerage, where most of my paid and SEO results come from. For an AI-native software startup, I set up SEO from zero and shipped website changes as developer-reviewed pull requests. I build with Claude and Claude Code without being a developer: the code in these repos was written by Claude under my direction, and each repo says who did what. I put the rules in files, so people and AI agents follow the same ones.
 
 **Key results**
 - Monthly marketing report automated into an AI-native workflow: under 1 hour a month.
