@@ -10,7 +10,6 @@ I'm a B2B marketer who builds the systems marketing runs on: measurement, lead h
 **Key results**
 - Monthly marketing report automated into an AI-native workflow: under 1 hour a month.
 - An A0 scientific conference poster now takes about 5 to 6 hours to build, down from 3 to 4 workdays.
-- Web-form analysis showed 97% of submissions were spam, and that spam followed form friction.
 - Colleagues across departments trained on Claude, with 100% adoption in the pilot group.
 - A B2B webinar that paid ads couldn't fill, turned around in 10 days with a €0 personal invite route.
 - 27 pull requests to production repositories, 19 merged, as a marketer who doesn't write code.
@@ -32,7 +31,6 @@ All demos use fictional companies and synthetic data.
 | Project | What it answers | Demo |
 |---|---|---|
 | [ivd-product-marketing-framework](https://github.com/kushchuk/ivd-product-marketing-framework) | When we promote a product, what do we get back? | [Dashboard](https://kushchuk.github.io/ivd-product-marketing-framework/dashboard/) |
-| [web-form-lead-quality](https://github.com/kushchuk/web-form-lead-quality) | Which web-form submissions are real leads, and what is the rest telling us? | [Dashboard](https://kushchuk.github.io/web-form-lead-quality/dashboard/) |
 | [campaign-launch-kit](https://github.com/kushchuk/campaign-launch-kit) | How does a one-person team launch a paid B2B campaign that can actually be measured? | [Tracker](https://kushchuk.github.io/campaign-launch-kit/tracker/campaign-tracker.html) |
 | [gtm-measurement-playbook](https://github.com/kushchuk/gtm-measurement-playbook) | How does a small B2B team get funnel reporting without leaking personal data? | |
 
