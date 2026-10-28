@@ -53,7 +53,6 @@ All demos use fictional companies and synthetic data.
 
 | Project | What it answers | Demo |
 |---|---|---|
-| [agent-ready-design-system](https://github.com/kushchuk/agent-ready-design-system) | How do you build a brand system that designers, developers and AI agents use from one source of truth? | |
 | [marketing-ops-automation](https://github.com/kushchuk/marketing-ops-automation) | How does one marketer run production, the website platform and brand consistency without changing how anyone else works? | |
 | [claude-onboarding-kit](https://github.com/kushchuk/claude-onboarding-kit) | How do colleagues who have never used an AI assistant learn to use one well and safely? | [Guide](https://kushchuk.github.io/claude-onboarding-kit/guide/) |
 | [claude-skills-for-marketers](https://github.com/kushchuk/claude-skills-for-marketers) | How do you package marketing methods as Claude skills that run the same way every time? | |
