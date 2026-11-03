@@ -46,7 +46,7 @@ All demos use fictional companies and synthetic data.
 
 | Project | What it answers | Demo |
 |---|---|---|
-| [agentic-seo-operating-system](https://github.com/kushchuk/agentic-seo-operating-system) | How do you run SEO as a versioned repository that people and AI agents both read and write? | |
+| [marketer-ships-with-claude-code](https://github.com/kushchuk/marketer-ships-with-claude-code) | How does a marketer who doesn't write code ship safe production changes with Claude Code, and run SEO as a repository that people and AI agents share? | |
 | [scientific-editorial-conventions](https://github.com/kushchuk/scientific-editorial-conventions) | How do you get scientific content into print without changing the science? | |
 
 ### Brand, operations and AI enablement
@@ -56,7 +56,6 @@ All demos use fictional companies and synthetic data.
 | [marketing-ops-automation](https://github.com/kushchuk/marketing-ops-automation) | How does one marketer run production, the website platform and brand consistency without changing how anyone else works? | |
 | [claude-onboarding-kit](https://github.com/kushchuk/claude-onboarding-kit) | How do colleagues who have never used an AI assistant learn to use one well and safely? | [Guide](https://kushchuk.github.io/claude-onboarding-kit/guide/) |
 | [claude-skills-for-marketers](https://github.com/kushchuk/claude-skills-for-marketers) | How do you package marketing methods as Claude skills that run the same way every time? | |
-| [marketer-ships-with-claude-code](https://github.com/kushchuk/marketer-ships-with-claude-code) | How does a marketer who doesn't write code ship safe production changes with Claude Code, including a full technical SEO and AEO audit? | |
 
 ## Tools and platforms
 
