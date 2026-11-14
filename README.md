@@ -10,7 +10,7 @@ I'm a B2B marketer who builds the systems marketing runs on: measurement, lead h
 **Key results**
 - Monthly marketing report automated into an AI-native workflow: under 1 hour a month.
 - An A0 scientific conference poster now takes about 5 to 6 hours to build, down from 3 to 4 workdays.
-- Colleagues across departments trained on Claude, with 100% adoption in the pilot group.
+- Colleagues across departments trained on Claude, and all six people in the pilot group now use it.
 - A B2B webinar that paid ads couldn't fill, turned around in 10 days with a €0 personal invite route.
 - Website and brand changes shipped to production through developer-reviewed pull requests, about 6 merged a month, as a marketer who doesn't write code.
 
