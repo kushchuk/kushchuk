@@ -31,7 +31,7 @@ All demos use fictional companies and synthetic data.
 | Project | What it answers | Demo |
 |---|---|---|
 | [ivd-product-marketing-framework](https://github.com/kushchuk/ivd-product-marketing-framework) | When we promote a product, what do we get back? | [Dashboard](https://kushchuk.github.io/ivd-product-marketing-framework/dashboard/) |
-| [campaign-launch-kit](https://github.com/kushchuk/campaign-launch-kit) | How does a one-person team launch a paid B2B campaign that can actually be measured? | [Tracker](https://kushchuk.github.io/campaign-launch-kit/tracker/campaign-tracker.html) |
+| [campaign-launch-kit](https://github.com/kushchuk/campaign-launch-kit) | How does a small marketing team launch a paid B2B campaign that can actually be measured? | [Tracker](https://kushchuk.github.io/campaign-launch-kit/tracker/campaign-tracker.html) |
 | [gtm-measurement-playbook](https://github.com/kushchuk/gtm-measurement-playbook) | How does a small B2B team get funnel reporting without leaking personal data? | |
 
 ### Pipeline and demand
@@ -53,7 +53,7 @@ All demos use fictional companies and synthetic data.
 
 | Project | What it answers | Demo |
 |---|---|---|
-| [marketing-ops-automation](https://github.com/kushchuk/marketing-ops-automation) | How does one marketer run production, the website platform and brand consistency without changing how anyone else works? | |
+| [marketing-ops-automation](https://github.com/kushchuk/marketing-ops-automation) | How does a digital marketer in a small team run production, the website platform and brand consistency without changing how anyone else works? | |
 | [claude-onboarding-kit](https://github.com/kushchuk/claude-onboarding-kit) | How do colleagues who have never used an AI assistant learn to use one well and safely? | [Guide](https://kushchuk.github.io/claude-onboarding-kit/guide/) |
 | [claude-skills-for-marketers](https://github.com/kushchuk/claude-skills-for-marketers) | How do you package marketing methods as Claude skills that run the same way every time? | |
 
