@@ -31,31 +31,12 @@ All demos use fictional companies and synthetic data.
 | Project | What it answers | Demo |
 |---|---|---|
 | [ivd-product-marketing-framework](https://github.com/kushchuk/ivd-product-marketing-framework) | When we promote a product, what do we get back? | [Dashboard](https://kushchuk.github.io/ivd-product-marketing-framework/dashboard/) |
-| [campaign-launch-kit](https://github.com/kushchuk/campaign-launch-kit) | How does a small marketing team launch a paid B2B campaign that can actually be measured? | [Tracker](https://kushchuk.github.io/campaign-launch-kit/tracker/campaign-tracker.html) |
-| [gtm-measurement-playbook](https://github.com/kushchuk/gtm-measurement-playbook) | How does a small B2B team get funnel reporting without leaking personal data? | |
-
-### Pipeline and demand
-
-| Project | What it answers | Demo |
-|---|---|---|
-| [abm-targeting-and-prospecting](https://github.com/kushchuk/abm-targeting-and-prospecting) | How do you build an ABM list for a niche market, and turn campaign exposure into something Sales can act on? | |
-| [trade-show-leads-to-crm](https://github.com/kushchuk/trade-show-leads-to-crm) | How does every badge scan reach the right salesperson in the CRM without anyone guessing? | |
-| [b2b-campaign-landers-playbook](https://github.com/kushchuk/b2b-campaign-landers-playbook) | How do you plan and ship webinar and lead-magnet landers, and fill the room with a €0 personal invite when paid ads don't work? | |
-
-### SEO, AEO and content
-
-| Project | What it answers | Demo |
-|---|---|---|
-| [marketer-ships-with-claude-code](https://github.com/kushchuk/marketer-ships-with-claude-code) | How does a marketer who doesn't write code ship safe production changes with Claude Code, and run SEO as a repository that people and AI agents share? | |
-| [scientific-editorial-conventions](https://github.com/kushchuk/scientific-editorial-conventions) | How do you get scientific content into print without changing the science? | |
 
 ### Brand, operations and AI enablement
 
 | Project | What it answers | Demo |
 |---|---|---|
 | [marketing-ops-automation](https://github.com/kushchuk/marketing-ops-automation) | How does a digital marketer in a small team run production, the website platform and brand consistency without changing how anyone else works? | |
-| [claude-onboarding-kit](https://github.com/kushchuk/claude-onboarding-kit) | How do colleagues who have never used an AI assistant learn to use one well and safely? | [Guide](https://kushchuk.github.io/claude-onboarding-kit/guide/) |
-| [claude-skills-for-marketers](https://github.com/kushchuk/claude-skills-for-marketers) | How do you package marketing methods as Claude skills that run the same way every time? | |
 
 ## Tools and platforms
 
