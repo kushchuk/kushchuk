@@ -14,6 +14,8 @@ I'm a B2B marketer who builds the systems marketing runs on: measurement, lead h
 - A B2B webinar that paid ads couldn't fill, turned around in 10 days with a €0 personal invite route.
 - Website and brand changes shipped to production through developer-reviewed pull requests, about 6 merged a month, as a marketer who doesn't write code.
 
+*This profile shows how I think and build: the frameworks, tools and templates behind my work, all on synthetic data. For results and numbers, see my [portfolio](https://valeriya-kushchuk.lovable.app).*
+
 ## Core expertise
 
 **Measurement and analytics:** GA4 and GTM setup · attribution under cookie consent · monthly reporting · data-quality and privacy audits · funnel and metric definitions
